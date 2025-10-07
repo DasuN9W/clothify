@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "343379807817",
+    "firebase_url": "https://modcloths-353c3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "modcloths-353c3",
+    "storage_bucket": "modcloths-353c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343379807817:android:2fe58c9a9b30f9d70a7998",
+        "android_client_info": {
+          "package_name": "com.example.mod_cloths"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-s8EudS_ndMr4PLfR_BlHKwBIjsQpcrI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
